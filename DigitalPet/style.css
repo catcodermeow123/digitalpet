@@ -1,0 +1,6 @@
+.pet-button{
+    font-size: 1.5rem;
+}
+.pet-button:hover{
+    transform: scale(1.1);
+}
